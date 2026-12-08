@@ -3,127 +3,97 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a0c0b">
-  <meta name="description" content="WellFrame makes random projects, Minecraft-inspired experiments, and useful tools. Explore the latest work and follow along.">
-  <meta property="og:title" content="WellFrame — Projects & experiments">
-  <meta property="og:description" content="Small projects. Big curiosity. A collection of things built for the fun of figuring them out.">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="WellFrame makes playful experiments, Minecraft-inspired projects, and useful tools.">
+  <meta property="og:title" content="WellFrame — Developer & maker">
+  <meta property="og:description" content="Random ideas, real projects, and the fun of figuring things out.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://wesgarewal-eng.github.io/">
   <link rel="canonical" href="https://wesgarewal-eng.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;450;500;550;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <title>WellFrame — Projects & experiments</title>
+  <script src="app.js" defer></script>
+  <title>WellFrame — Developer & maker</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="noise" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="WellFrame home">
-        <span class="brand-mark" aria-hidden="true">W</span>
-        <span>WellFrame</span>
-      </a>
-      <div class="nav-links">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <a class="nav-github" href="https://github.com/wesgarewal-eng" target="_blank" rel="noopener noreferrer" aria-label="WellFrame on GitHub (opens in a new tab)">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.55v-2.23c-3.22.7-3.9-1.37-3.9-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.57-.29-5.27-1.28-5.27-5.72 0-1.26.45-2.3 1.19-3.11-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.19a10.98 10.98 0 0 1 5.78 0c2.2-1.5 3.17-1.19 3.17-1.19.63 1.59.23 2.77.11 3.06.74.81 1.19 1.85 1.19 3.11 0 4.45-2.71 5.42-5.29 5.71.42.36.79 1.06.79 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"/></svg>
-        <span>GitHub</span>
-      </a>
+  <header class="header page-width">
+    <a class="wordmark" href="#top" aria-label="WellFrame home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 4 14 5-10 5 10 4-14"/></svg>
+      <span>WellFrame</span>
+    </a>
+    <nav class="header-links" aria-label="Social links">
+      <a href="https://github.com/wesgarewal-eng" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.youtube.com/@WellFrame212" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero shell" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Building things for the fun of it</p>
-        <h1 id="hero-title">Small projects.<br><span>Big curiosity.</span></h1>
-        <p class="hero-intro">I’m WellFrame. I turn random ideas into real projects—usually inspired by Minecraft, always driven by the fun of figuring things out.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="button button-secondary" href="https://www.youtube.com/@WellFrame212" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.12-2.12C19.5 3.58 12 3.58 12 3.58s-7.5 0-9.38.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.12 2.12c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3 3 0 0 0 2.12-2.12A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.84 12 9.6 15.6Z"/></svg>
-            YouTube
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-visual" aria-label="The WellFrame project process: imagine, build, and share">
-        <div class="visual-glow" aria-hidden="true"></div>
-        <div class="process-card">
-          <div class="window-bar">
-            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-            <span>the_process.exe</span>
-            <span class="window-mark" aria-hidden="true">✦</span>
-          </div>
-          <div class="process-body">
-            <p class="code-comment">// How an idea becomes a project</p>
-            <ol class="process-list">
-              <li><span class="step-number">01</span><div><strong>Imagine</strong><span>Start with a random idea.</span></div><span class="step-icon" aria-hidden="true">✧</span></li>
-              <li><span class="step-number">02</span><div><strong>Build</strong><span>Experiment until it works.</span></div><span class="step-icon" aria-hidden="true">⌁</span></li>
-              <li><span class="step-number">03</span><div><strong>Share</strong><span>Put it out into the world.</span></div><span class="step-icon" aria-hidden="true">↗</span></li>
-            </ol>
-            <div class="process-status"><span><i aria-hidden="true"></i> Currently creating</span><span>Always learning</span></div>
-          </div>
-        </div>
-        <div class="floating-note" aria-hidden="true"><span>✦</span> Just keep building.</div>
-      </div>
+  <main id="main" class="page-width">
+    <section class="intro" id="top" aria-labelledby="intro-title">
+      <div class="avatar" aria-hidden="true"><span>W</span><i></i></div>
+      <h1 id="intro-title">WellFrame <span>is an independent developer</span> making <a href="#projects">playful experiments</a> and <a href="#projects">useful tools</a>. Usually inspired by Minecraft. Always learning something new.</h1>
+      <p class="intro-note">Random ideas, real projects, and the fun of figuring things out.</p>
     </section>
 
-    <section class="work-section shell" id="work" aria-labelledby="work-title">
-      <div class="section-heading">
-        <div><p class="section-kicker">Selected work</p><h2 id="work-title">Things I’ve built</h2></div>
-        <p>A growing collection of experiments, tools, and ideas brought to life.</p>
+    <section class="projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-label">
+        <h2 id="projects-title">Projects</h2>
+        <span>Selected public work</span>
       </div>
 
-      <a class="project-card" href="https://github.com/wesgarewal-eng/govee_mcp" target="_blank" rel="noopener noreferrer" aria-label="View govee_mcp on GitHub (opens in a new tab)">
-        <div class="project-number">01</div>
-        <div class="project-main">
-          <div class="project-tags"><span>AI</span><span>MCP</span><span>Smart home</span></div>
-          <h3>govee_mcp<span class="project-dot">_</span></h3>
-          <p>An MCP that connects AI assistants to the Govee API, making it possible for AI to interact with Govee devices.</p>
+      <div class="carousel" aria-roledescription="carousel" aria-label="GitHub repositories">
+        <div class="carousel-viewport" id="carousel-viewport" aria-live="polite">
+          <article class="project-slide" aria-label="Repository 1 of 1">
+            <a class="project-art" href="https://github.com/wesgarewal-eng/govee_mcp" target="_blank" rel="noopener noreferrer" aria-label="Open govee_mcp on GitHub">
+              <div class="art-top"><span>PUBLIC REPOSITORY</span><span>001</span></div>
+              <div class="art-grid" aria-hidden="true"></div>
+              <div class="repo-glyph" aria-hidden="true"><span>g</span><span>m</span></div>
+              <div class="art-bottom"><span>govee_mcp</span><span>↗</span></div>
+            </a>
+            <div class="project-info">
+              <div><h3>govee_mcp</h3><p>Use your Govee API to make an MCP that any AI can use.</p></div>
+              <span class="project-language">Experiment</span>
+            </div>
+          </article>
         </div>
-        <div class="project-side">
-          <div class="project-icon" aria-hidden="true">
-            <svg viewBox="0 0 64 64"><path d="M13 45 32 8l19 37H13Z"/><path d="m22 45 10-19 10 19M32 45v11"/></svg>
+
+        <div class="carousel-footer">
+          <div class="carousel-status"><span id="slide-current">01</span><span class="status-divider"></span><span id="slide-total">01</span></div>
+          <div class="carousel-progress" aria-hidden="true"><span id="carousel-progress-bar"></span></div>
+          <div class="carousel-buttons">
+            <button id="previous-slide" type="button" aria-label="Previous repository" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12.5 4.5-5 5.5 5 5.5"/></svg></button>
+            <button id="next-slide" type="button" aria-label="Next repository" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5 5.5-5 5.5"/></svg></button>
           </div>
-          <span class="project-link">View project <span aria-hidden="true">↗</span></span>
-        </div>
-      </a>
-      <p class="more-projects"><span aria-hidden="true">+</span> More experiments are on the way.</p>
-    </section>
-
-    <section class="about-section" id="about" aria-labelledby="about-title">
-      <div class="about-inner shell">
-        <div class="about-label"><p class="section-kicker">A little about me</p><span class="about-symbol" aria-hidden="true">✳</span></div>
-        <div class="about-copy">
-          <h2 id="about-title">Curious by nature.<br>Building by choice.</h2>
-          <p>I like exploring ideas, learning new tools, and seeing where a bit of curiosity leads. My projects usually start with “what if?” and end with something I can share.</p>
-          <p>Minecraft is often the inspiration, but not the limit. If something looks interesting, I’m probably going to try building it.</p>
-          <div class="interest-list" aria-label="Interests"><span>Minecraft</span><span>Creative coding</span><span>Useful tools</span><span>Random ideas</span></div>
         </div>
       </div>
+      <p class="repository-note"><span aria-hidden="true">↳</span> New public repositories appear here automatically.</p>
     </section>
 
-    <section class="contact-section shell" id="contact" aria-labelledby="contact-title">
-      <p class="section-kicker">Say hello</p>
-      <h2 id="contact-title">Got an idea?<br><span>Let’s talk.</span></h2>
-      <p>Questions, project ideas, or just want to connect?<br>My inbox is open.</p>
-      <a class="contact-email" href="mailto:wesgarewal@gmail.com">wesgarewal@gmail.com <span aria-hidden="true">↗</span></a>
-      <div class="social-links">
-        <a href="https://github.com/wesgarewal-eng" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-        <a href="https://www.youtube.com/@WellFrame212" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
-        <a href="mailto:wesgarewal@gmail.com">Email <span aria-hidden="true">↗</span></a>
+    <section class="details" id="about" aria-label="About WellFrame">
+      <div class="detail-row">
+        <h2>About</h2>
+        <div><p>I like exploring ideas, learning new tools, and seeing where a little curiosity leads. Most projects start with “what if?” and end with something worth sharing.</p><p>Minecraft is often the inspiration, but never the limit.</p></div>
+      </div>
+      <div class="detail-row principles">
+        <h2>Approach</h2>
+        <ul><li>Stay curious.</li><li>Start small.</li><li>Figure it out.</li><li>Share the result.</li></ul>
+      </div>
+      <div class="detail-row">
+        <h2>Elsewhere</h2>
+        <div class="elsewhere-links">
+          <a href="https://github.com/wesgarewal-eng" target="_blank" rel="noopener noreferrer">GitHub <span>Code and experiments</span><i aria-hidden="true">↗</i></a>
+          <a href="https://www.youtube.com/@WellFrame212" target="_blank" rel="noopener noreferrer">YouTube <span>@WellFrame212</span><i aria-hidden="true">↗</i></a>
+          <a href="mailto:wesgarewal@gmail.com">Email <span>wesgarewal@gmail.com</span><i aria-hidden="true">↗</i></a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer shell">
-    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">W</span><span>WellFrame</span></a>
-    <p>Built with curiosity. Shared for fun.</p>
-    <p>© <span id="year">2026</span> WellFrame</p>
-  </footer>
+  <footer class="footer page-width"><span>© 2026 WellFrame</span><span>Built with curiosity.</span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
